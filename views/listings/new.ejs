@@ -3,37 +3,42 @@
     <div class="col-8 offset-2">
     <br><br>
     <h3>Create a new list!</h3>
-    <form method="POST" action="/listings">
+    <form method="POST" action="/listings" novalidate class="needs-validation">
         <div class="mb-3">
         <label for="title" class="form-label"> Title</label>
-        <input name="listing[title]" placeholder="Enter the title" type="text" class="form-control">         
+        <input name="listing[title]" placeholder="Enter the title" type="text" class="form-control" required> 
+        <div class="valid-feedback">Tttile looks good!</div>        
         </div>
         
         <div class="mb-3">
         <label for="Description" class="form-label"> Description</label>
-        <textarea name="listing[description]" placeholder="Enter the description" class="form-control"></textarea>         
+        <textarea name="listing[description]" placeholder="Enter the description" class="form-control" required></textarea>  
+        <div class="invalid-feedback">Please enter a short description!</div>       
         </div>
 
         <div class="mb-3">
         <label for="image" class="form-label">Image</label>
-        <input name="listing[image]" placeholder="Enter image url" class="form-control">
+        <input name="listing[image]" placeholder="Enter image url" class="form-control" >
         </div>
         
         <div class="row">
         <div class="mb-3 col-md-4">
         <label for="price" class="form-label">Price</label>
-        <input name="listing[price]" placeholder="Enter price" type="number" class="form-control">
+        <input name="listing[price]" placeholder="Enter price" class="form-control" required >
+        <div class="invalid-feedback">Please enter a valid price!</div>
         </div>
        
         <div class="mb-3 col-md-8">
         <label for="country" class="form-label">Country</label>
-        <input name="listing[country]" placeholder="Enter the country name" type="text" class="form-control">
+        <input name="listing[country]" placeholder="Enter the country name" type="text" class="form-control" required>
+        <div class="invalid-feedback">Please enter a valid country!</div>
         </div>
         </div>
 
         <div class="mb-3">
         <label for="location" class="form label">Location</label>
-        <input name="listing[location]" placeholder="Enter the Location"  type="text" class="form-control">
+        <input name="listing[location]" placeholder="Enter the Location"  type="text" class="form-control" required>
+        <div class="invalid-feedback">Please enter a valid location!</div>
         </div>
         <br> 
         <button class="btn btn-dark add-btn mt-3">Add </button>
@@ -41,3 +46,4 @@
     </form>
 </div>
 </div>
+<script src="/JavaScript/script.js"></script>
